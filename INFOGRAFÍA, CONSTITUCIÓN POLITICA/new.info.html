@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infografía Constitución 1991</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4faff;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .header {
+      text-align: center;
+      background: #0a3d62;
+      color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 27px;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+
+    .timeline {
+      position: relative;
+      margin: 18px auto;
+      padding: 10px 0;
+      width: 90%;
+    }
+
+    .timeline::after {
+      content: '';
+      position: absolute;
+      width: 6px;
+      background: #0a3d62;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      margin-left: -3px;
+    }
+
+    .container {
+      padding: 20px;
+      position: relative;
+      background: inherit;
+      width: 50%;
+    }
+
+    .container.left {
+      left: 0;
+    }
+
+    .container.right {
+      left: 50%;
+    }
+
+    .content {
+      padding: 20px;
+      background: #fff;
+      position: relative;
+      border-radius: 7px;
+      box-shadow: 0px 3px 6px rgba(0,0,0,0.2);
+    }
+
+    .container.left .content::before {
+      content: "➔";
+      position: absolute;
+      top: 17px;
+      right: -20px;
+      font-size: 18px;
+      color: #0a3d62;
+    }
+
+    .container.right .content::before {
+      content: "➔";
+      position: absolute;
+      top: 18px;
+      left: -20px;
+      font-size: 18px;
+      transform: rotate(180deg);
+      color: #0a3d62;
+    }
+
+    .content h2 {
+      margin-top: 0;
+      font-size: 17px;
+      color: #0a3d62;
+    }
+
+    .content p {
+      font-size: 12px;
+      color: #333;
+    }
+
+    .content img {
+      max-width: 100%;
+      margin-top: 8px;
+      border-radius: 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Hechos y antecedentes que llevaron a la creación de la Constitución de 1991.</h1>
+    <p>Elaborado por: Carlos Mario Suarez Culma (u20251234812)</p>
+  </div>
+
+  <div class="timeline">
+
+    <div class="container left">
+      <div class="content">
+        <h2>1. Constitución de 1886</h2>
+        <p>Centralista, presidencialista y con un enfoque conservador.
+
+Estuvo vigente por más de 100 años y limitaba la participación ciudadana.</p>
+        <img src="63e5048b6f0c164503a5dd60.jpg" alt="Constitución 1886">
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>2. La Violencia (años 40–50)</h2>
+        <p>Conflicto bipartidista entre liberales y conservadores.
+
+Millones de víctimas y una profunda fractura social y política.</p>
+        <img src="images.jpg" alt="La Violencia">
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>3. Frente Nacional (1958–1974)</h2>
+        <p>Acuerdo político entre liberales y conservadores para alternarse el poder.
+
+Si bien trajo cierta estabilidad, excluyó a otras fuerzas políticas y movimientos sociales.</p>
+        <img src="presidentes-del-frente-nacional.jpg" alt="Frente Nacional">
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>4. Movimientos sociales (70s–80s)</h2>
+        <p>Exigencias de mayor democracia, participación y apertura política.
+
+Creciente reclamo frente a las limitaciones de la Constitución de 1886.</p>
+        <img src="descarga.jpg" alt="Movimientos sociales">
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>5. Narcotráfico y magnicidios (1980s)</h2>
+        <p>Auge de carteles de droga, sicariato y atentados contra líderes sociales y políticos.
+
+Crisis de seguridad y debilitamiento del Estado.</p>
+        <img src="descargaS.jpg" alt="Narcotráfico">
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>6. Séptima Papeleta (1990)</h2>
+        <p>Estudiantes impulsan un mecanismo para convocar una Asamblea Constituyente.
+
+Ciudadanía vota simbólicamente a favor de una nueva Constitución.</p>
+        <img src="WH7XDWLP.jpg" alt="Séptima papeleta">
+      </div>
+    </div>
+
+    <div class="container left">
+      <div class="content">
+        <h2>7. Asamblea Constituyente (1990–1991)</h2>
+        <p>El gobierno de César Gaviria convoca oficialmente.
+
+Se eligen representantes de partidos tradicionales, movimientos sociales, indígenas y exguerrilleros desmovilizados.</p>
+        <img src="descargapo.jpg" alt="Asamblea Constituyente">
+      </div>
+    </div>
+
+    <div class="container right">
+      <div class="content">
+        <h2>8. Promulgación de la Constitución (1991)</h2>
+        <p>El 4 de julio de 1991 se aprueba la nueva Carta Magna.
+
+Se caracteriza por la ampliación de derechos, el reconocimiento de la diversidad cultural y étnica, y la apertura democrática.</p>
+        <img src="imagefd.jpg" alt="Constitución 1991">
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
